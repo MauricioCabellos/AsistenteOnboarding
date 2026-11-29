@@ -146,7 +146,7 @@ resultado = ejecutor_agente.invoke(
 #         elegible = meses_trabajados >= 6
         
 #         mensaje_elegibilidad = (
-#             "Cumples con el período mínimo de 6 meses, por lo que puedes hacer uso de tus días acumulados solicitándolos con 15 días de anticipación."
+#             "Cumples con el período mínimo de 6 meses, por lo que puedes hacer uso de tus días acumulados solicitándolos con 15 días de anticipación. Coordina con tu jefatura"
 #             if elegible else
 #             "Aún no cumples con el período mínimo de 6 meses desde tu fecha de ingreso. Podrás solicitar el uso de tus días acumulados una vez cumplido dicho plazo."
 #         )
