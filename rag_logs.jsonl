@@ -1,0 +1,5 @@
+{"ts": "2026-11-20T21:16:00", "level": "INFO", "msg": "inicio_cadena", "trace_id": "trace-b6434515", "root_run_id": "01a1fb75-c0f7-72a7-afe0-16664a89828d"}
+{"ts": "2026-11-20T21:16:00", "level": "INFO", "msg": "retriever_start", "trace_id": "trace-b6434515", "run_id": "01a1fb75-c0f7-72a7-afe0-1669acc6d017", "parent_run_id": "01a1fb75-c0f7-72a7-afe0-166825e2e110", "query_len": 85, "query_hash": "ee352bd09307", "meta_trace": {"trace_id": "trace-b6434515", "ls_retriever_name": "vectorstore", "ls_vector_store_provider": "Chroma", "ls_embedding_provider": "GoogleGenerativeAIEmbeddings"}}
+{"ts": "2026-11-20T21:16:01", "level": "INFO", "msg": "retriever_end", "trace_id": "trace-b6434515", "n_documents": 3, "huellas_docs": ["ddaff72e7a78", "7c2b9da406a6", "6fa55197ecd7"]}
+{"ts": "2026-11-20T21:16:01", "level": "INFO", "msg": "llm_start", "trace_id": "trace-b6434515", "run_id": "01a1fb75-c4c4-717a-95ba-2de13fa44eab", "parent_run_id": "01a1fb75-c0f7-72a7-afe0-16664a89828d", "n_prompts": 1}
+{"ts": "2026-11-20T21:16:03", "level": "INFO", "msg": "llm_end", "trace_id": "trace-b6434515", "chars_respuesta": 276, "respuesta_hash": "d522bbc4a79f"}
