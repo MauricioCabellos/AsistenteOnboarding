@@ -1,0 +1,25 @@
+name: proyecto-clase #prefijo para nombrar contenedores y red privada
+
+services: #Lista de contenedores que forman la aplicación
+  api: #nombre del primer contenedor
+    build: . #busca el Dockerfile en la raiz para crear la imagen
+    image: api-clase:0.3 #nombre y versión de la imagen que se creará
+    environment: #variables de entorno inyectadas al arrancar
+      GEMINI_API_KEY: ${GEMINI_API_KEY}:- #llave de la API de Gemini y en .env y si no lo tienes colócalo con un -
+      ENTORNO: ${ENTORNO:-desarrollo}
+    ports:
+      - "8000:8000" #puente: Puerto 8000 de tu pc al puerto 8000 del contenedor
+
+  interfaz: #nombre del segundo contenedor
+    build: ./interfaz #busca el Dockerfile en la carpeta intefaz
+    image: interfaz-clase:0.1
+    environment:
+      API_URL: http://api:8000
+    ports:
+      - "8080:8000" #el puerto 8080 es el de mi PC y el 8000 es el del contenedor
+    depends_on: #control de dependencias de arranque
+      api:
+        condition: service_healthy #no arranca hasta que /bienvenido de 'api' devuelva 200
+
+
+  

@@ -1,0 +1,8 @@
+.git
+.venv
+__pychache__
+*.pyc
+.env
+cliente_externo.py
+tests
+docs
